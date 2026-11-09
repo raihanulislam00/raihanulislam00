@@ -22,22 +22,7 @@
 - 🎓 Studying **Computer Science & Engineering** at **American International University-Bangladesh** (2022–2026)
 - 💼 Former **Software Engineering Trainee** at **Deep Mind Labs AI** — built AI-powered NPC interaction features with Next.js & NestJS
 - 🌐 Former **Microsoft Student Ambassador** — led workshops for 1,000+ students nationwide on Azure, AI & cloud
-- ⚔️ Competitive Programmer — **Codeforces Specialist** (Max Rating: **1543**), solved **1800+** problems
-- 🏆 **Meta Hacker Cup 2025** Round 3 — Global Rank **340 / 7000+**, Local Rank **15**
 - 📍 Based in **Dhaka, Bangladesh**
-
----
-
-## 🏆 Achievements & Competitive Programming
-
-| 🏅 Achievement | Details |
-|---|---|
-| Codeforces Specialist | Max Rating **1543** |
-| Problems Solved | **1800+** across Codeforces, CodeChef & AtCoder |
-| Meta Hacker Cup 2025 | Round 3 · Global Rank **340/7000+** · Local Rank **15** |
-| Meta Hacker Cup 2024 | Round 3 · Global Rank **1142/8000+** · Local Rank **21** |
-| ICPC Asia Dhaka Regional | Qualified in **2022** & **2025** |
-| Build with AI Hack Days @EMK | Hackathon Rank **7** |
 
 ---
 
@@ -145,7 +130,6 @@ I write about software engineering, competitive programming, and tech on:
   <a href="mailto:raihanulislamnahid22@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://linkedin.com/in/raihanulislam00"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://twitter.com/raihanulislam00"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://codeforces.com/profile/RayanBD"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
   <a href="https://leetcode.com/raihanulislam00"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
   <a href="https://stackoverflow.com/users/23089430/raihanul-islam"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stack-overflow&logoColor=white"/></a>
   <a href="https://www.facebook.com/raihanulislam00"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
