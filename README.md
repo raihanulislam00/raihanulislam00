@@ -112,11 +112,10 @@ Real-time weather and air-quality monitoring dashboard for Bangladesh with inter
 
 ## Contribution
 <p align="center">
-  <img src="https://raw.githubusercontent.com/raihanulislam00/demo-gitskins/output/space-shooter.gif" width="100%" alt="Animated contribution Space Shooter game" />
-</p>
-
-<p align="center">
-  <a href="https://www.gitskins.com/readme-generator"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raihanulislam00/raihanulislam00/output/contribution-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/raihanulislam00/raihanulislam00/output/contribution-snake.svg" width="100%" alt="Snake game animation of raihanulislam00's GitHub contributions" />
+  </picture>
 </p>
 
 <br />
