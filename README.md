@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Raihanul Islam</h1>
-<h3 align="center">Software Engineer · Competitive Programmer · Microsoft Student Ambassador</h3>
+<h3 align="center">Software Engineer · Researcher · Competitive Programmer</h3>
 
 <p align="center">
   <a href="https://raihanulislam0.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-blueviolet?style=for-the-badge&logo=vercel" /></a>
   <a href="https://linkedin.com/in/raihanulislam00"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
   <a href="mailto:raihanulislamnahid22@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" /></a>
-  <a href="https://medium.com/@roll_num_44"><img src="https://img.shields.io/badge/Medium-Read%20Blogs-brightgreen?style=for-the-badge&logo=medium" /></a>
+  <a href="https://raihanulislam00.github.io/"><img src="https://img.shields.io/badge/Blog-Read%20Blogs-brightgreen?style=for-the-badge&logo=medium" /></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,9 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Studying **Computer Science & Engineering** at **American International University-Bangladesh** (2022–2026)
+- 🎓 B.Sc. in **Computer Science & Engineering**, **American International University-Bangladesh** (2022–2026)
+- 🔬 Student Researcher at **ELITE Research Lab** (remote) — language models and NLP
+- 📝 I write on my [blog](https://raihanulislam00.github.io/) about research and software engineering
 - 💼 Former **Software Engineering Trainee** at **Deep Mind Labs AI** — built AI-powered NPC interaction features with Next.js & NestJS
 - 🌐 Former **Microsoft Student Ambassador** — led workshops for 1,000+ students nationwide on Azure, AI & cloud
 - 📍 Based in **Dhaka, Bangladesh**
@@ -126,7 +128,7 @@ Real-time weather and air-quality monitoring dashboard for Bangladesh with inter
 
 I write about software engineering, competitive programming, and tech on:
 
-[![Medium](https://img.shields.io/badge/Medium-@roll__num__44-black?style=flat-square&logo=medium)](https://medium.com/@roll_num_44)
+[![Medium](https://img.shields.io/badge/Medium-@roll__num__44-black?style=flat-square&logo=medium)](https://raihanulislam00.github.io/)
 [![Dev.to](https://img.shields.io/badge/Dev.to-raihanulislam00-0A0A0A?style=flat-square&logo=dev.to)](https://dev.to/raihanulislam00)
 [![Blog](https://img.shields.io/badge/Blog-raihanulislam00.github.io-orange?style=flat-square)](https://raihanulislam00.github.io/home)
 
